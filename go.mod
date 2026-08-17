@@ -5,6 +5,7 @@ go 1.25.7
 require (
 	github.com/gorilla/websocket v1.5.3
 	github.com/grafana/grafana-plugin-sdk-go v0.290.1
+	golang.org/x/crypto v0.50.0
 	
 )
 
